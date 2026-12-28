@@ -2,7 +2,7 @@
  
 Estudiante de la **Licenciatura en Tecnologías de Información** (CUCEA, Universidad de Guadalajara), con enfoque en **ciberseguridad e infraestructura de TI**.
  
-Me interesa el monitoreo de seguridad, la gestión de vulnerabilidades y el despliegue de soluciones basadas en contenedores.
+Me interesa el monitoreo de seguridad, la gestión de vulnerabilidades, sistemas operativos, infraestructura de redes y el despliegue de soluciones basadas en contenedores.
  
 ---
  
