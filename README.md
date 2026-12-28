@@ -1,16 +1,32 @@
-## Hi there 👋
-
-<!--
-**DaniMR1Z0/DaniMR1Z0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hola, soy Daniel Macías 👋 — `DaniMR1Z0`
+ 
+Estudiante de la **Licenciatura en Tecnologías de Información** (CUCEA, Universidad de Guadalajara), con enfoque en **ciberseguridad e infraestructura de TI**.
+ 
+Me interesa el monitoreo de seguridad, la gestión de vulnerabilidades y el despliegue de soluciones basadas en contenedores.
+ 
+---
+ 
+## 🛠️ Tecnologías y herramientas
+ 
+- **Seguridad:** Wazuh (SIEM/XDR) · OpenVAS / Greenbone · FortiGate · ESET
+- **Infraestructura:** Docker · WSL2 · Linux (Ubuntu) · Windows 11
+- **Conceptos:** SIEM · FIM · SCA (CIS) · Gestión de vulnerabilidades (CVE) · Hardening
+- **Otros:** ERPNext · Redes locales · Scripting (PowerShell / Bash)
+ 
+## 📌 Proyectos destacados
+ 
+- **Monitoreo de vulnerabilidades con Wazuh + Docker** — SIEM centralizado sobre WSL2 para detección de vulnerabilidades (CVE), monitoreo de integridad de archivos (FIM) y evaluación de configuración (SCA) en una red local.
+- *(Próximamente más proyectos…)*
+ 
+## 📈 Aprendiendo y explorando
+ 
+Actualmente profundizando en ciberseguridad defensiva, hardening de sistemas y automatización de infraestructura.
+ 
+## 📫 Contacto
+ 
+- 📧 Correo: `[ joxerboy02@gmail.com ]`
+- 📍 Guadalajara, Jalisco, México
+ 
+---
+ 
+> *"La seguridad no es un producto, es un proceso."*
